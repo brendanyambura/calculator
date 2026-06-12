@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Advanced Calculator</string>
+    <string name="hint_first_number">Enter first number</string>
+    <string name="hint_second_number">Enter second number</string>
+    <string name="btn_add">+</string>
+    <string name="btn_subtract">−</string>
+    <string name="btn_multiply">×</string>
+    <string name="btn_divide">÷</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_sqrt">√</string>
+    <string name="btn_percent">%</string>
+    <string name="btn_square">x²</string>
+    <string name="btn_swap">Swap Fields</string>
+    <string name="label_result">Result: </string>
+    <string name="label_history">Calculation History:</string>
+    <string name="error_empty">Please enter numbers</string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+    <string name="error_invalid">Invalid input</string>
+    <string name="error_negative_sqrt">Cannot square root a negative number</string>
+    <string name="msg_percent_of">%1$s %% of %2$s</string>
+</resources>

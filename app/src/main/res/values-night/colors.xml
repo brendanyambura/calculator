@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#BB86FC</color>
+    <color name="primaryVariant">#3700B3</color>
+    <color name="secondaryColor">#03DAC6</color>
+    <color name="backgroundColor">#121212</color>
+    <color name="surfaceColor">#1E1E1E</color>
+    <color name="errorColor">#CF6679</color>
+    <color name="textColorPrimary">#FFFFFF</color>
+    <color name="textColorSecondary">#BDBDBD</color>
+    <color name="buttonColor">#333333</color>
+    <color name="buttonTextColor">#FFFFFF</color>
+    <color name="accentColor">#FF80AB</color>
+</resources>
